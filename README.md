@@ -35,7 +35,6 @@ I used these to study the algorithms of the course. The code was written or comp
 | Topic | Exercise | What it practices |
 |---|---|---|
 | Graphs | [Kruskal](graphs/kruskal-mst) | Minimum spanning tree, cycle detection with DFS. |
-| Graphs | [Travelling salesman with Christofides](graphs/tsp-christofides) | Approximation algorithm with a guaranteed bound. |
 | Optimization (MiniZinc) | [Maximum flow](minizinc/max-flow) | Network flow and conservation constraints. |
 | Optimization (MiniZinc) | [Minimum cut](minizinc/minimum-cut) | Set variables and two goals in one objective. |
 
