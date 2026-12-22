@@ -1,5 +1,7 @@
 # Minimum cut
 
+> Study implementation: the code was written with the help of AI. See the [main README](../../README.md).
+
 Separate a source from a sink by cutting pipes with the lowest possible total capacity. If there is a tie, keep as few nodes as possible on the side of the source.
 
 The same question appears in security: which connections have to be removed so that an attacker cannot get from one machine to another?

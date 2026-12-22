@@ -1,5 +1,7 @@
 # Minimum spanning tree with Kruskal
 
+> Study implementation: the code was written with the help of AI. See the [main README](../../README.md).
+
 Connect every node of a network with the least cable: choose the edges with the lowest total weight that keep the graph connected.
 
 ## Approach

@@ -6,6 +6,8 @@ The exercises are organized by topic rather than by week. Each one has its own f
 
 ## Exercises
 
+### My solutions
+
 | Topic | Exercise | What it practices |
 |---|---|---|
 | Lists | [Order crossover](lists/order-crossover) | Operator from genetic algorithms: slicing, circular traversal and list membership. |
@@ -13,8 +15,6 @@ The exercises are organized by topic rather than by week. Each one has its own f
 | Sorting | [Quicksort](sorting/quicksort) | Divide and conquer, partition in place. |
 | Sorting | [Playlist order](sorting/playlist-merge-sort) | Stable merge sort with a custom order. |
 | Graphs | [DSatur colouring](graphs/dsatur-coloring) | Greedy heuristic for graph colouring. |
-| Graphs | [Kruskal](graphs/kruskal-mst) | Minimum spanning tree, cycle detection with DFS. |
-| Graphs | [Travelling salesman with Christofides](graphs/tsp-christofides) | Approximation algorithm with a guaranteed bound. |
 | Dynamic programming | [House robber](dynamic-programming/house-robber) | Tabulation, memoization and rebuilding the solution. |
 | Dynamic programming | [House robber with a longer gap](dynamic-programming/house-robber-cooldown) | Adapting a recurrence to a new rule. |
 | Dynamic programming | [0/1 knapsack](dynamic-programming/knapsack-01) | Two-dimensional table, memoization and rebuilding the solution. |
@@ -25,19 +25,28 @@ The exercises are organized by topic rather than by week. Each one has its own f
 | Optimization (MiniZinc) | [House robber](minizinc/house-robber) | From a recurrence to a model with constraints. |
 | Optimization (MiniZinc) | [Knapsack](minizinc/knapsack) | Capacity constraint and variable domains. |
 | Optimization (MiniZinc) | [Kidney exchange](minizinc/kidney-exchange) | Assignment problem with `alldifferent`. |
-| Optimization (MiniZinc) | [Maximum flow](minizinc/max-flow) | Network flow and conservation constraints. |
-| Optimization (MiniZinc) | [Minimum cut](minizinc/minimum-cut) | Set variables and two goals in one objective. |
 
 The knapsack problem is solved with dynamic programming, branch and bound and constraints, so the three approaches can be compared.
 
+### Study implementations, written with AI
+
+I used these to study the algorithms of the course. The code was written or completed with the help of AI, so they are kept apart from my own solutions.
+
+| Topic | Exercise | What it practices |
+|---|---|---|
+| Graphs | [Kruskal](graphs/kruskal-mst) | Minimum spanning tree, cycle detection with DFS. |
+| Graphs | [Travelling salesman with Christofides](graphs/tsp-christofides) | Approximation algorithm with a guaranteed bound. |
+| Optimization (MiniZinc) | [Maximum flow](minizinc/max-flow) | Network flow and conservation constraints. |
+| Optimization (MiniZinc) | [Minimum cut](minizinc/minimum-cut) | Set variables and two goals in one objective. |
+
 ## Structure of each exercise
 
-- `solve.py`, or a `.mzn` model in the MiniZinc exercises: my solution.
+- `solve.py`, or a `.mzn` model in the MiniZinc exercises: the solution.
 - `test_solve.py` or `test_model.py`: tests with `pytest`. Most of them compare the solution with a brute force version on small random cases.
 - `main.py`: small script that reads the input and prints the result (when the exercise needs one).
 - `README.md`: the problem in my own words, approach, example and complexity.
 
-The solutions are mine. The tests, the CI setup and the documentation were prepared with the help of AI.
+The two branch and bound exercises were completed with the help of AI. So were the tests, the CI setup and the documentation of the whole repository.
 
 ## Running the tests
 

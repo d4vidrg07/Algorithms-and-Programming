@@ -1,5 +1,7 @@
 # Maximum flow
 
+> Study implementation: the model was started by me and completed with the help of AI. See the [main README](../../README.md).
+
 Send as much water as possible from a source to a sink through pipes with limited capacity. The same model describes traffic or data networks.
 
 ## Approach
