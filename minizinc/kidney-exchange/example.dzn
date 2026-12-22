@@ -1,0 +1,3 @@
+n = 4;
+donor_groups = [Blue, Blue, Red, Green];
+recipient_groups = [Orange, Blue, Green, Blue];

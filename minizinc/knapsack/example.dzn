@@ -1,0 +1,4 @@
+n = 3;
+capacity = 8;
+value = [10, 12, 9];
+weight = [4, 6, 3];
