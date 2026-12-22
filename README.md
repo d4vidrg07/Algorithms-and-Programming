@@ -16,9 +16,16 @@ More exercises are added as the course progresses: graphs (BFS), backtracking (N
 ## Structure of each exercise
 
 - `solve.py`: my solution.
-- `main.py` and `utils.py`: course template that handles input and output (when the exercise includes them).
-- `README.md`: statement, approach, example and complexity.
-- Sample input or tests when available.
+- `test_solve.py`: tests with `pytest`.
+- `main.py`: small script that reads the input and prints the result (when the exercise needs one).
+- `README.md`: the problem in my own words, approach, example and complexity.
+
+## Running the tests
+
+    pip install -r requirements.txt
+    ./run_all_tests.sh
+
+To test one exercise, run `pytest` inside its folder. GitHub Actions runs every test on each pull request.
 
 ## Related repositories
 
