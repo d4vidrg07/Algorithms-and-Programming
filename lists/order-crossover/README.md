@@ -1,4 +1,4 @@
-# S1a - Order Crossover
+# Order crossover
 
 Implementation of the Order Crossover operator used in genetic algorithms. Given two parent lists with the same elements in different order and two cut points, it builds a child list:
 
@@ -15,8 +15,13 @@ Example:
     upper_bound = 9
     child       = [4, 5, 6, 7, 8, 9, 2, 12, 1, 10, 11, 3]
 
-Only `solve.py` is my own code. `main.py` and `utils.py` come from the course template (they handle input and output), and `test1.txt` is my own sample input.
+## Complexity
+
+Every element of `parent2` is looked up in the child list, so the time is O(n²) for parents of n elements. The extra space is O(n).
 
 ## Run
 
     python main.py < test1.txt
+    pytest
+
+`main.py` only reads the input and prints the result. The tests compare `solve.py` with a second implementation on random parents.
