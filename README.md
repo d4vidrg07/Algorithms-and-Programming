@@ -1,24 +1,22 @@
 # Algorithms and Programming
 
-Exercises and exams from the **Algorithms and Programming** course of my Computer Engineering degree at ULPGC (University of Las Palmas de Gran Canaria). All solutions are written in **Python**.
-
-The exercises are organized by topic rather than by week. Each one has its own folder with a README that explains the problem, my approach and how to run it.
+My Python exercises for the Algorithms and Programming course, second year of Computer Engineering at ULPGC (Las Palmas de Gran Canaria). There are only two for now, sorted by topic.
 
 ## Exercises
 
-| Topic | Exercise | What it practices |
+| Topic | Exercise | What it does |
 |---|---|---|
-| Lists | [Order Crossover](lists/order-crossover) | Order crossover operator from genetic algorithms: slicing, circular traversal and list membership. |
-| Strings | [Calibration sum](strings/calibration-sum) | Scanning strings from both ends, edge cases and unit tests with `pytest`. |
+| Lists | [Order Crossover](lists/order-crossover) | Mixes two lists into a new one, as genetic algorithms do. |
+| Strings | [Calibration sum](strings/calibration-sum) | Adds up the first and last digit of each string. |
 
-More exercises are added as the course progresses: graphs (BFS), backtracking (N queens), dynamic programming (knapsack) and past exams.
+Next I want to add BFS, N queens, knapsack and some past exams.
 
-## Structure of each exercise
+## What's in each folder
 
 - `solve.py`: my solution.
 - `test_solve.py`: tests with `pytest`.
 - `main.py`: small script that reads the input and prints the result (when the exercise needs one).
-- `README.md`: the problem in my own words, approach, example and complexity.
+- `README.md`: what the problem is and how I solved it.
 
 ## Running the tests
 
@@ -27,7 +25,4 @@ More exercises are added as the course progresses: graphs (BFS), backtracking (N
 
 To test one exercise, run `pytest` inside its folder. GitHub Actions runs every test on each pull request.
 
-## Related repositories
-
-- [Python](https://github.com/d4vidrg07/Python): linked lists, object-oriented programming and exam exercises.
-- [java-dsa](https://github.com/d4vidrg07/java-dsa): the same kind of data structures in Java.
+I also have repositories with [Python](https://github.com/d4vidrg07/Python) and [Java](https://github.com/d4vidrg07/java-dsa) exercises from other courses.
